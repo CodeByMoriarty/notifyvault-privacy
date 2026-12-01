@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — NotifyVault</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0D1117; color: #F2F5F8; line-height: 1.6; margin: 0; padding: 24px 16px 48px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; color: #42D392; margin-top: 32px; }
+  p, li { color: #D6DEE8; }
+  .meta { color: #8BB9FF; font-size: 14px; }
+  a { color: #42D392; }
+  .note { border: 1px solid #42D392; border-radius: 8px; padding: 12px 14px; background: #131A24; }
+  @media (prefers-color-scheme: light) {
+    body { background: #fff; color: #111; }
+    p, li { color: #333; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — NotifyVault</h1>
+<p class="meta"><strong>Last updated:</strong> 2026-12-01<br>
+<strong>App:</strong> NotifyVault (com.notifyvault.app), version 1.0.0<br>
+<strong>Contact:</strong> alacambradev@gmail.com</p>
+
+<h2>What NotifyVault does</h2>
+<p>NotifyVault saves notifications that Android delivers to your device, so you can search and revisit them after they disappear from the notification shade. It only saves notifications posted <strong>after</strong> you grant Notification Access.</p>
+
+<h2>What NotifyVault itself collects and sends: nothing</h2>
+<p>NotifyVault itself sends no notification content anywhere. Your saved notifications are stored only on your device, in a local database. NotifyVault has no account system, no cloud server, no backend, and no analytics. It does not log notification text, and it does not share notification content with any other app or service.</p>
+<p>Notification Access is a system permission you grant in Android Settings (Settings &gt; Apps &gt; Special app access &gt; Notification access). You can revoke it at any time; NotifyVault then stops capturing, and anything already saved stays on your device until you delete it.</p>
+
+<h2>Advertising</h2>
+<p>NotifyVault is free, and to keep it free we show banner ads from Google AdMob. To show ads, the app includes the Google Mobile Ads SDK and the User Messaging Platform (UMP) consent SDK, and requests the INTERNET, ACCESS_NETWORK_STATE, and AD_ID permissions for those SDKs only.</p>
+<p>To serve and measure ads, Google may collect device identifiers (including the advertising ID on Android 13+), IP address, and ad-interaction data, under Google's own privacy policy. In the EEA/UK, the app asks for your consent through Google's consent form before personalized ads are shown, and you can change that choice at any time in the app under Settings &gt; Ads &amp; privacy.</p>
+<p class="note">Your notification content is never shared with AdMob or any other service — ads use only the ad data described above.</p>
+
+<h2>Data stored on your device</h2>
+<ul>
+<li>Saved notifications: app name, title, message text, sender and conversation title when Android provides them, timestamps, and your read / favorite / mute choices. Stored in a local Room database (<code>notifyvault.db</code>).</li>
+<li>Settings: theme, retention period, onboarding state, and per-app capture/mute choices. Stored in local DataStore Preferences.</li>
+<li>Backups are disabled (<code>android:allowBackup="false"</code>), so saved notifications are not backed up to your Google account.</li>
+</ul>
+
+<h2>Your controls</h2>
+<ul>
+<li>Delete any single notification, select several to delete, or clear the whole archive (Settings &gt; Clear all data, with confirmation).</li>
+<li>Choose how long notifications are kept: 7, 30, 90, or 180 days, or keep forever. Older notifications are deleted automatically once a day. The default is 90 days.</li>
+<li>Exclude any app from capture (Settings &gt; Which apps to capture) or mute an app's Inbox group (long-press a group, or the bell in its thread). Muting only changes how the group is displayed; it does not stop capture.</li>
+<li>Export your archive to a JSON file you choose (Settings &gt; Export to JSON). The file goes only where you save it.</li>
+<li>Uninstalling the app deletes everything stored on the device.</li>
+</ul>
+
+<h2>Children</h2>
+<p>NotifyVault is not directed at children under 13, and we do not knowingly collect personal information from children. The app itself collects nothing; ad serving by Google is governed by Google's policies.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at the privacy-policy URL listed on the Play Store listing before the change takes effect in a released version.</p>
+
+<h2>Data Safety summary (Play Store)</h2>
+<ul>
+<li><strong>Data collected by NotifyVault itself:</strong> none.</li>
+<li><strong>Data shared by NotifyVault itself:</strong> none.</li>
+<li><strong>Data collected by Google AdMob, for advertising:</strong> device identifiers (including advertising ID), IP address, and ad-interaction data, for advertising and measurement, under Google's privacy policy. Users can opt out of personalized ads via the in-app consent form (Settings &gt; Ads &amp; privacy) and via Android's "Delete advertising ID" setting.</li>
+<li><strong>Data deletion:</strong> delete saved notifications in the app or uninstall the app; no server-side data exists to delete.</li>
+</ul>
+</main>
+</body>
+</html>
